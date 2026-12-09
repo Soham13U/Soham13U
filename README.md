@@ -152,30 +152,6 @@ I care about clean architecture and building products with purpose.
 
 <br>
 
-## `05` / git log --stats
 
-<div align="center">
-
-<a href="https://github.com/Soham13U">
-  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/soham13u?cardType=level-alternate&theme=tokyonight&preferLogin=false&Points.Issues=0" alt="GitHub statistics"/>
-</a>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Soham13U&bg_color=1a1b26&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=33467c&hide_border=true&hide_title=true" width="100%" alt="Contribution activity"/>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-<code>soham@github:~$ exit</code>
-
-<br><br>
-
-<sub>.v.</sub>
 
 </div>
