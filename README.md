@@ -3,7 +3,7 @@
 
 <!-- HEADER -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b26&height=150&section=header&text=Soham%20Upadeo&fontSize=48&fontColor=c0caf5&fontAlignY=42&desc=S%20O%20F%20T%20W%20A%20R%20E%20%20%20E%20N%20G%20I%20N%20E%20E%20R&descSize=12&descAlignY=72" width="100%" alt="Soham Upadeo"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b26&height=150&section=header&text=Soham%20Upadeo&fontSize=48&fontColor=c0caf5&fontAlignY=42&desc=S%20O%20F%20T%20W%20A%20R%20E%40%20%20E%20N%20G%20I%20N%20E%20E%20R&descSize=12&descAlignY=72" width="100%" alt="Soham Upadeo"/>
 
 <br>
 
